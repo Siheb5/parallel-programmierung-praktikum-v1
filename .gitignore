@@ -1,0 +1,24 @@
+# Build output
+build/
+build-tests/
+build-solution/
+cmake-build-*/
+
+# Dataset (downloaded separately, see README)
+mnist_test.csv
+
+# Compiled objects / binaries
+*.o
+*.obj
+*.out
+*.exe
+DNN_app
+
+# SLURM job logs
+stdout*.txt
+stderr*.txt
+
+# Editor / OS cruft
+.vscode/
+.idea/
+.DS_Store
